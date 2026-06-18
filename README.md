@@ -23,7 +23,7 @@ Key concepts I learned include encryption, encryption keys, key policies, access
 
 This project took me approximately 1 hour to complete. The most challenging part was understanding how KMS key policies interact with IAM permissions and how encryption affects access to data. It was most rewarding to see how AWS automatically protects encrypted data and denies unauthorized access.
 
-I chose to do this project today because data security is a critical aspect of cloud computing and cybersecurity. Learning how encryption works in AWS helps me build practical cloud security skills. Something that would make learning with NextWork even better is having more real-world security scenarios and troubleshooting exercises.
+I chose to do this project today because data security is a critical aspect of cloud computing and cybersecurity. Learning how encryption works in AWS helps me build practical cloud security skills. Something that would make learning even better is having more real-world security scenarios and troubleshooting exercises.
 
 ---
 
