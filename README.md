@@ -3,12 +3,6 @@
 **Author:** Abhishek Iyer  
 **Email:** aiyer084@gmail.com
 
----
-
-![Image](http://learn.nextwork.org/enthusiastic_navy_agile_cape_gooseberry/uploads/aws-security-kms_w0x1y2z3)
-
----
-
 ## Introducing Today's Project!
 
 In this project, I will demonstrate how to protect sensitive data in AWS using AWS Key Management Service (KMS). We will create and manage encryption keys, use those keys to encrypt an Amazon DynamoDB database, test data encryption and decryption, observe how AWS blocks unauthorized access, and configure permissions so authorized users can securely access encrypted data.
